@@ -405,6 +405,32 @@ h3 {
   color: var(--muted);
 }
 
+.lang-switch ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.88rem;
+}
+
+.lang-switch a {
+  display: inline-flex;
+  min-height: 2.25rem;
+  align-items: center;
+  padding: 0.3rem 0.6rem;
+  color: var(--muted);
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.lang-switch a:hover,
+.lang-switch a[aria-current="true"] {
+  color: var(--ink);
+  background: var(--surface-muted);
+}
+
 .error-page {
   display: grid;
   min-height: 68vh;
